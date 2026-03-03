@@ -19,3 +19,11 @@ public class BinarySearch {
 
         return -1; // Target not found
     }
+public static void main(String[] args) {
+        int[] data = {2, 5, 8, 12, 16, 23, 38, 56, 72, 91};
+        int target = 23;
+        int result = search(data, target);
+        
+        System.out.println(result != -1 ? "Element found at index: " + result : "Not found");
+    }
+}
